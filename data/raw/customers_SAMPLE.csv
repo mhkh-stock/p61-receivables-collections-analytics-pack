@@ -1,0 +1,121 @@
+customer_id,customer_name,customer_type,region,collector,terms_days,credit_limit_pkr,opened_year
+CUST-001,Islamabad Supermarket 001 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),30,1500000,2025
+CUST-002,Attock Supermarket 002 (SAMPLE),Supermarket,Attock,Collector C (SAMPLE),30,1500000,2020
+CUST-003,Rawalpindi General Store 003 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),15,1000000,2021
+CUST-004,Rawalpindi Hotel / Cafe 004 (SAMPLE),Hotel / Cafe,Rawalpindi,Collector A (SAMPLE),30,1500000,2024
+CUST-005,Chakwal General Store 005 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),30,5000000,2024
+CUST-006,Rawalpindi Pharmacy 006 (SAMPLE),Pharmacy,Rawalpindi,Collector A (SAMPLE),30,1000000,2020
+CUST-007,Rawalpindi General Store 007 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),30,1500000,2019
+CUST-008,Islamabad General Store 008 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,1000000,2019
+CUST-009,Attock Supermarket 009 (SAMPLE),Supermarket,Attock,Collector C (SAMPLE),30,2000000,2022
+CUST-010,Rawalpindi General Store 010 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),45,1500000,2024
+CUST-011,Islamabad Institutional 011 (SAMPLE),Institutional,Islamabad,Collector B (SAMPLE),45,5000000,2020
+CUST-012,Attock Hotel / Cafe 012 (SAMPLE),Hotel / Cafe,Attock,Collector C (SAMPLE),45,3000000,2022
+CUST-013,Chakwal General Store 013 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),15,1000000,2019
+CUST-014,Attock Pharmacy 014 (SAMPLE),Pharmacy,Attock,Collector C (SAMPLE),15,3000000,2022
+CUST-015,Islamabad Supermarket 015 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),15,600000,2020
+CUST-016,Islamabad General Store 016 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),45,3000000,2021
+CUST-017,Rawalpindi Supermarket 017 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),30,1000000,2020
+CUST-018,Islamabad General Store 018 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,2000000,2024
+CUST-019,Chakwal Supermarket 019 (SAMPLE),Supermarket,Chakwal,Collector E (SAMPLE),30,3000000,2025
+CUST-020,Rawalpindi General Store 020 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),30,1500000,2025
+CUST-021,Chakwal General Store 021 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),30,3000000,2019
+CUST-022,Rawalpindi General Store 022 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),45,5000000,2023
+CUST-023,Rawalpindi Institutional 023 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),45,3000000,2025
+CUST-024,Rawalpindi Supermarket 024 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),15,1500000,2021
+CUST-025,Rawalpindi Supermarket 025 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),30,3000000,2022
+CUST-026,Jhelum General Store 026 (SAMPLE),General Store,Jhelum,Collector D (SAMPLE),15,5000000,2021
+CUST-027,Jhelum Supermarket 027 (SAMPLE),Supermarket,Jhelum,Collector D (SAMPLE),30,600000,2023
+CUST-028,Islamabad Supermarket 028 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),30,5000000,2022
+CUST-029,Rawalpindi Pharmacy 029 (SAMPLE),Pharmacy,Rawalpindi,Collector A (SAMPLE),45,2000000,2022
+CUST-030,Chakwal Pharmacy 030 (SAMPLE),Pharmacy,Chakwal,Collector E (SAMPLE),15,600000,2023
+CUST-031,Islamabad General Store 031 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,1500000,2020
+CUST-032,Rawalpindi Supermarket 032 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),45,1000000,2023
+CUST-033,Islamabad General Store 033 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),45,1500000,2020
+CUST-034,Rawalpindi General Store 034 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),30,3000000,2023
+CUST-035,Attock General Store 035 (SAMPLE),General Store,Attock,Collector C (SAMPLE),30,1500000,2021
+CUST-036,Rawalpindi General Store 036 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),30,5000000,2025
+CUST-037,Rawalpindi Institutional 037 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),30,2000000,2019
+CUST-038,Rawalpindi General Store 038 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),15,1000000,2022
+CUST-039,Chakwal General Store 039 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),15,1000000,2024
+CUST-040,Rawalpindi Institutional 040 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),30,600000,2025
+CUST-041,Rawalpindi Supermarket 041 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),30,600000,2025
+CUST-042,Islamabad Supermarket 042 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),45,600000,2023
+CUST-043,Rawalpindi Hotel / Cafe 043 (SAMPLE),Hotel / Cafe,Rawalpindi,Collector A (SAMPLE),15,3000000,2022
+CUST-044,Jhelum General Store 044 (SAMPLE),General Store,Jhelum,Collector D (SAMPLE),15,1500000,2023
+CUST-045,Rawalpindi General Store 045 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),45,3000000,2024
+CUST-046,Rawalpindi Supermarket 046 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),45,600000,2019
+CUST-047,Rawalpindi Supermarket 047 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),30,1000000,2021
+CUST-048,Attock Pharmacy 048 (SAMPLE),Pharmacy,Attock,Collector C (SAMPLE),30,1500000,2023
+CUST-049,Jhelum Pharmacy 049 (SAMPLE),Pharmacy,Jhelum,Collector D (SAMPLE),15,2000000,2022
+CUST-050,Attock General Store 050 (SAMPLE),General Store,Attock,Collector C (SAMPLE),15,600000,2020
+CUST-051,Attock General Store 051 (SAMPLE),General Store,Attock,Collector C (SAMPLE),30,2000000,2025
+CUST-052,Islamabad Hotel / Cafe 052 (SAMPLE),Hotel / Cafe,Islamabad,Collector B (SAMPLE),15,1500000,2023
+CUST-053,Islamabad General Store 053 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,1500000,2025
+CUST-054,Jhelum General Store 054 (SAMPLE),General Store,Jhelum,Collector D (SAMPLE),30,1500000,2021
+CUST-055,Rawalpindi General Store 055 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),45,1000000,2020
+CUST-056,Rawalpindi Institutional 056 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),30,1500000,2024
+CUST-057,Rawalpindi General Store 057 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),15,1500000,2025
+CUST-058,Rawalpindi General Store 058 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),30,3000000,2022
+CUST-059,Rawalpindi Institutional 059 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),30,600000,2019
+CUST-060,Chakwal Institutional 060 (SAMPLE),Institutional,Chakwal,Collector E (SAMPLE),30,2000000,2023
+CUST-061,Islamabad Institutional 061 (SAMPLE),Institutional,Islamabad,Collector B (SAMPLE),15,2000000,2024
+CUST-062,Attock General Store 062 (SAMPLE),General Store,Attock,Collector C (SAMPLE),15,5000000,2022
+CUST-063,Islamabad General Store 063 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,600000,2019
+CUST-064,Islamabad General Store 064 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),45,1000000,2019
+CUST-065,Chakwal Institutional 065 (SAMPLE),Institutional,Chakwal,Collector E (SAMPLE),15,1000000,2022
+CUST-066,Rawalpindi General Store 066 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),45,2000000,2020
+CUST-067,Islamabad Pharmacy 067 (SAMPLE),Pharmacy,Islamabad,Collector B (SAMPLE),30,1500000,2022
+CUST-068,Islamabad General Store 068 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,2000000,2024
+CUST-069,Islamabad General Store 069 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,5000000,2024
+CUST-070,Rawalpindi General Store 070 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),15,600000,2021
+CUST-071,Chakwal Supermarket 071 (SAMPLE),Supermarket,Chakwal,Collector E (SAMPLE),30,1500000,2024
+CUST-072,Chakwal Hotel / Cafe 072 (SAMPLE),Hotel / Cafe,Chakwal,Collector E (SAMPLE),30,1500000,2021
+CUST-073,Chakwal Institutional 073 (SAMPLE),Institutional,Chakwal,Collector E (SAMPLE),15,600000,2022
+CUST-074,Islamabad Supermarket 074 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),45,2000000,2022
+CUST-075,Islamabad General Store 075 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,1000000,2020
+CUST-076,Rawalpindi Institutional 076 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),45,1000000,2021
+CUST-077,Islamabad General Store 077 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,1000000,2022
+CUST-078,Attock Supermarket 078 (SAMPLE),Supermarket,Attock,Collector C (SAMPLE),30,5000000,2020
+CUST-079,Jhelum Supermarket 079 (SAMPLE),Supermarket,Jhelum,Collector D (SAMPLE),30,1000000,2022
+CUST-080,Attock General Store 080 (SAMPLE),General Store,Attock,Collector C (SAMPLE),30,1500000,2022
+CUST-081,Islamabad Pharmacy 081 (SAMPLE),Pharmacy,Islamabad,Collector B (SAMPLE),45,1500000,2023
+CUST-082,Islamabad General Store 082 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,1500000,2020
+CUST-083,Jhelum Institutional 083 (SAMPLE),Institutional,Jhelum,Collector D (SAMPLE),45,3000000,2023
+CUST-084,Islamabad Supermarket 084 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),45,1500000,2020
+CUST-085,Jhelum General Store 085 (SAMPLE),General Store,Jhelum,Collector D (SAMPLE),30,1500000,2019
+CUST-086,Jhelum Supermarket 086 (SAMPLE),Supermarket,Jhelum,Collector D (SAMPLE),30,1000000,2023
+CUST-087,Islamabad Pharmacy 087 (SAMPLE),Pharmacy,Islamabad,Collector B (SAMPLE),30,1000000,2025
+CUST-088,Islamabad General Store 088 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,1000000,2024
+CUST-089,Chakwal General Store 089 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),30,2000000,2025
+CUST-090,Islamabad Supermarket 090 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),30,5000000,2020
+CUST-091,Rawalpindi General Store 091 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),30,1000000,2019
+CUST-092,Rawalpindi General Store 092 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),45,2000000,2020
+CUST-093,Chakwal General Store 093 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),15,5000000,2021
+CUST-094,Rawalpindi Hotel / Cafe 094 (SAMPLE),Hotel / Cafe,Rawalpindi,Collector A (SAMPLE),30,1000000,2024
+CUST-095,Islamabad Hotel / Cafe 095 (SAMPLE),Hotel / Cafe,Islamabad,Collector B (SAMPLE),30,3000000,2021
+CUST-096,Rawalpindi Supermarket 096 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),45,1000000,2023
+CUST-097,Attock General Store 097 (SAMPLE),General Store,Attock,Collector C (SAMPLE),45,600000,2025
+CUST-098,Chakwal Hotel / Cafe 098 (SAMPLE),Hotel / Cafe,Chakwal,Collector E (SAMPLE),30,3000000,2022
+CUST-099,Jhelum General Store 099 (SAMPLE),General Store,Jhelum,Collector D (SAMPLE),15,2000000,2020
+CUST-100,Chakwal General Store 100 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),15,5000000,2020
+CUST-101,Rawalpindi Institutional 101 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),45,1500000,2022
+CUST-102,Chakwal Hotel / Cafe 102 (SAMPLE),Hotel / Cafe,Chakwal,Collector E (SAMPLE),30,600000,2019
+CUST-103,Islamabad Institutional 103 (SAMPLE),Institutional,Islamabad,Collector B (SAMPLE),45,5000000,2025
+CUST-104,Chakwal Supermarket 104 (SAMPLE),Supermarket,Chakwal,Collector E (SAMPLE),30,5000000,2024
+CUST-105,Chakwal Supermarket 105 (SAMPLE),Supermarket,Chakwal,Collector E (SAMPLE),30,1500000,2021
+CUST-106,Islamabad Supermarket 106 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),30,2000000,2019
+CUST-107,Islamabad Hotel / Cafe 107 (SAMPLE),Hotel / Cafe,Islamabad,Collector B (SAMPLE),30,5000000,2024
+CUST-108,Attock General Store 108 (SAMPLE),General Store,Attock,Collector C (SAMPLE),30,3000000,2022
+CUST-109,Chakwal Pharmacy 109 (SAMPLE),Pharmacy,Chakwal,Collector E (SAMPLE),30,2000000,2020
+CUST-110,Islamabad General Store 110 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),45,600000,2025
+CUST-111,Rawalpindi General Store 111 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),15,1000000,2023
+CUST-112,Islamabad General Store 112 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,3000000,2024
+CUST-113,Islamabad Supermarket 113 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),30,3000000,2024
+CUST-114,Attock Pharmacy 114 (SAMPLE),Pharmacy,Attock,Collector C (SAMPLE),30,2000000,2021
+CUST-115,Attock Hotel / Cafe 115 (SAMPLE),Hotel / Cafe,Attock,Collector C (SAMPLE),30,3000000,2019
+CUST-116,Islamabad General Store 116 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,1000000,2020
+CUST-117,Islamabad Hotel / Cafe 117 (SAMPLE),Hotel / Cafe,Islamabad,Collector B (SAMPLE),15,600000,2019
+CUST-118,Islamabad General Store 118 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,2000000,2019
+CUST-119,Rawalpindi Pharmacy 119 (SAMPLE),Pharmacy,Rawalpindi,Collector A (SAMPLE),15,2000000,2019
+CUST-120,Jhelum Supermarket 120 (SAMPLE),Supermarket,Jhelum,Collector D (SAMPLE),30,3000000,2019

@@ -1,0 +1,25 @@
+rule,passed,detail
+customer_id unique,True,120
+invoice_id unique,True,2266
+payment_id unique,True,2619
+every invoice customer exists,True,
+every payment invoice exists,True,
+every payment customer matches invoice customer,True,
+invoice amounts positive,True,17300
+payment amounts positive,True,2400
+no invoice overpaid,True,
+due_date = invoice_date + terms_days,True,
+"terms in {15,30,45}",True,"[15, 30, 45]"
+no payment before invoice date,True,
+no payment after as-of 2026-12-24,True,2026-12-24
+no invoice after 2026-12-20,True,2026-12-20
+no invoice before 2026-01-01,True,2026-01-01
+credit limits positive,True,
+collectors: exactly 5,True,5
+regions: exactly 5,True,5
+customer types: exactly 5,True,5
+invoice collector matches customer collector,True,
+payment methods in known set,True,"['Bank transfer', 'Cash', 'Cheque', 'Mobile wallet']"
+no missing values anywhere,True,
+SAMPLE label on every customer name,True,
+billed - collected = outstanding identity holds,True,

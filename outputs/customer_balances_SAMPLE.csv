@@ -1,0 +1,121 @@
+customer_id,customer_name,customer_type,region,collector,terms_days,credit_limit_pkr,invoices,billed_pkr,paid_pkr,outstanding_pkr,overdue_pkr,on_time_share_pct,avg_days_late,collection_rate_pct,credit_utilisation_pct,segment
+CUST-056,Rawalpindi Institutional 056 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),30,1500000,21,7987400,3432600,4554800,3930100,6.16,63.5,42.98,303.65,Chronic / at-risk
+CUST-025,Rawalpindi Supermarket 025 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),30,3000000,23,6052700,2671000,3381700,3041400,1.18,51.3,44.13,112.72,Chronic / at-risk
+CUST-086,Jhelum Supermarket 086 (SAMPLE),Supermarket,Jhelum,Collector D (SAMPLE),30,1000000,21,5448700,2209500,3239200,2932900,14.84,45.0,40.55,323.92,Chronic / at-risk
+CUST-103,Islamabad Institutional 103 (SAMPLE),Institutional,Islamabad,Collector B (SAMPLE),45,5000000,20,6648400,3577400,3071000,1961800,1.79,27.7,53.81,61.42,Slow
+CUST-037,Rawalpindi Institutional 037 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),30,2000000,16,6182100,3337800,2844300,2555900,8.5,55.4,53.99,142.22,Chronic / at-risk
+CUST-001,Islamabad Supermarket 001 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),30,1500000,22,6472300,3833900,2638400,1888400,1.02,31.9,59.24,175.89,Slow
+CUST-049,Jhelum Pharmacy 049 (SAMPLE),Pharmacy,Jhelum,Collector D (SAMPLE),15,2000000,19,3414500,799400,2615100,2332900,0.0,83.8,23.41,130.76,Chronic / at-risk
+CUST-090,Islamabad Supermarket 090 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),30,5000000,14,4235200,1957100,2278100,2151800,0.0,64.3,46.21,45.56,Chronic / at-risk
+CUST-032,Rawalpindi Supermarket 032 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),45,1000000,28,7589300,5442700,2146600,835400,0.0,37.9,71.72,214.66,Slow
+CUST-023,Rawalpindi Institutional 023 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),45,3000000,23,8123600,6085900,2037700,389800,12.39,9.1,74.92,67.92,Reliable
+CUST-047,Rawalpindi Supermarket 047 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),30,1000000,22,6132600,4292200,1840400,158200,4.5,33.4,69.99,184.04,Slow
+CUST-026,Jhelum General Store 026 (SAMPLE),General Store,Jhelum,Collector D (SAMPLE),15,5000000,21,2372500,611200,1761300,1326600,0.0,70.4,25.76,35.23,Chronic / at-risk
+CUST-019,Chakwal Supermarket 019 (SAMPLE),Supermarket,Chakwal,Collector E (SAMPLE),30,3000000,16,5312400,3560800,1751600,1496100,0.0,33.7,67.03,58.39,Slow
+CUST-040,Rawalpindi Institutional 040 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),30,600000,21,8493900,6762300,1731600,1085300,0.0,29.3,79.61,288.6,Slow
+CUST-076,Rawalpindi Institutional 076 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),45,1000000,19,5540700,3971700,1569000,0,57.61,1.7,71.68,156.9,Prompt
+CUST-041,Rawalpindi Supermarket 041 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),30,600000,18,5850500,4359100,1491400,394100,15.44,7.9,74.51,248.57,Reliable
+CUST-028,Islamabad Supermarket 028 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),30,5000000,15,4659600,3330900,1328700,0,66.4,0.8,71.48,26.57,Prompt
+CUST-096,Rawalpindi Supermarket 096 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),45,1000000,14,3390100,2115200,1274900,0,54.65,1.6,62.39,127.49,Prompt
+CUST-070,Rawalpindi General Store 070 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),15,600000,21,2222000,976500,1245500,1096200,0.0,66.6,43.95,207.58,Chronic / at-risk
+CUST-048,Attock Pharmacy 048 (SAMPLE),Pharmacy,Attock,Collector C (SAMPLE),30,1500000,15,1699200,489800,1209400,1005100,0.0,54.2,28.83,80.63,Chronic / at-risk
+CUST-017,Rawalpindi Supermarket 017 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),30,1000000,19,5744200,4616800,1127400,0,68.25,1.8,80.37,112.74,Prompt
+CUST-088,Islamabad General Store 088 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,1000000,24,2576300,1510700,1065600,908400,0.0,39.8,58.64,106.56,Slow
+CUST-046,Rawalpindi Supermarket 046 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),45,600000,13,3743700,2689500,1054200,0,64.28,0.9,71.84,175.7,Prompt
+CUST-099,Jhelum General Store 099 (SAMPLE),General Store,Jhelum,Collector D (SAMPLE),15,2000000,14,1735600,730100,1005500,833200,0.0,112.6,42.07,50.28,Chronic / at-risk
+CUST-031,Islamabad General Store 031 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,1500000,21,1865100,869300,995800,796900,0.0,70.6,46.61,66.39,Chronic / at-risk
+CUST-119,Rawalpindi Pharmacy 119 (SAMPLE),Pharmacy,Rawalpindi,Collector A (SAMPLE),15,2000000,18,2466800,1478000,988800,988800,0.0,86.3,59.92,49.44,Chronic / at-risk
+CUST-083,Jhelum Institutional 083 (SAMPLE),Institutional,Jhelum,Collector D (SAMPLE),45,3000000,20,6927100,5947100,980000,760800,0.0,28.0,85.85,32.67,Slow
+CUST-098,Chakwal Hotel / Cafe 098 (SAMPLE),Hotel / Cafe,Chakwal,Collector E (SAMPLE),30,3000000,19,2913800,1967100,946700,129700,15.2,10.7,67.51,31.56,Reliable
+CUST-071,Chakwal Supermarket 071 (SAMPLE),Supermarket,Chakwal,Collector E (SAMPLE),30,1500000,15,4475000,3529800,945200,31300,65.76,2.2,78.88,63.01,Prompt
+CUST-057,Rawalpindi General Store 057 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),15,1500000,17,1628900,728100,900800,725900,0.0,67.4,44.7,60.05,Chronic / at-risk
+CUST-005,Chakwal General Store 005 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),30,5000000,16,1696900,803000,893900,893900,5.74,73.2,47.32,17.88,Chronic / at-risk
+CUST-060,Chakwal Institutional 060 (SAMPLE),Institutional,Chakwal,Collector E (SAMPLE),30,2000000,17,5759500,4885900,873600,418800,0.0,34.4,84.83,43.68,Slow
+CUST-105,Chakwal Supermarket 105 (SAMPLE),Supermarket,Chakwal,Collector E (SAMPLE),30,1500000,21,6792100,5927700,864400,152400,83.1,0.6,87.27,57.63,Prompt
+CUST-011,Islamabad Institutional 011 (SAMPLE),Institutional,Islamabad,Collector B (SAMPLE),45,5000000,18,6659400,5829100,830300,0,71.8,2.0,87.53,16.61,Prompt
+CUST-065,Chakwal Institutional 065 (SAMPLE),Institutional,Chakwal,Collector E (SAMPLE),15,1000000,21,6942100,6121900,820200,0,64.37,3.5,88.19,82.02,Reliable
+CUST-074,Islamabad Supermarket 074 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),45,2000000,17,4372400,3552300,820100,820100,6.01,36.6,81.24,41.0,Slow
+CUST-036,Rawalpindi General Store 036 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),30,5000000,24,2156400,1346000,810400,810400,0.0,83.7,62.42,16.21,Chronic / at-risk
+CUST-115,Attock Hotel / Cafe 115 (SAMPLE),Hotel / Cafe,Attock,Collector C (SAMPLE),30,3000000,19,3809600,3102900,706700,304400,16.52,8.0,81.45,23.56,Reliable
+CUST-063,Islamabad General Store 063 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,600000,15,1942300,1264300,678000,117100,10.2,7.6,65.09,113.0,Reliable
+CUST-069,Islamabad General Store 069 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,5000000,25,2669900,2002900,667000,333000,2.79,35.3,75.02,13.34,Slow
+CUST-117,Islamabad Hotel / Cafe 117 (SAMPLE),Hotel / Cafe,Islamabad,Collector B (SAMPLE),15,600000,23,4425700,3761000,664700,664700,0.98,37.5,84.98,110.78,Slow
+CUST-015,Islamabad Supermarket 015 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),15,600000,18,5846400,5185100,661300,0,71.96,1.8,88.69,110.22,Prompt
+CUST-009,Attock Supermarket 009 (SAMPLE),Supermarket,Attock,Collector C (SAMPLE),30,2000000,24,6026800,5374700,652100,0,77.28,1.8,89.18,32.6,Prompt
+CUST-109,Chakwal Pharmacy 109 (SAMPLE),Pharmacy,Chakwal,Collector E (SAMPLE),30,2000000,16,2591000,1973600,617400,506400,0.0,36.8,76.17,30.87,Slow
+CUST-024,Rawalpindi Supermarket 024 (SAMPLE),Supermarket,Rawalpindi,Collector A (SAMPLE),15,1500000,15,4712200,4096500,615700,615700,12.26,6.3,86.93,41.05,Reliable
+CUST-029,Rawalpindi Pharmacy 029 (SAMPLE),Pharmacy,Rawalpindi,Collector A (SAMPLE),45,2000000,16,2581000,1971300,609700,196000,0.0,41.3,76.38,30.48,Chronic / at-risk
+CUST-077,Islamabad General Store 077 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,1000000,16,1461300,897100,564200,564200,0.0,88.1,61.39,56.42,Chronic / at-risk
+CUST-045,Rawalpindi General Store 045 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),45,3000000,24,2907000,2371700,535300,0,66.41,1.2,81.59,17.84,Prompt
+CUST-110,Islamabad General Store 110 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),45,600000,25,2356500,1852900,503600,336200,2.77,36.5,78.63,83.93,Slow
+CUST-080,Attock General Store 080 (SAMPLE),General Store,Attock,Collector C (SAMPLE),30,1500000,12,1169600,674700,494900,223400,0.0,81.0,57.69,32.99,Chronic / at-risk
+CUST-004,Rawalpindi Hotel / Cafe 004 (SAMPLE),Hotel / Cafe,Rawalpindi,Collector A (SAMPLE),30,1500000,26,4360700,3879800,480900,298700,74.74,1.8,88.97,32.06,Reliable
+CUST-021,Chakwal General Store 021 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),30,3000000,25,2992100,2521500,470600,0,64.07,2.5,84.27,15.69,Prompt
+CUST-114,Attock Pharmacy 114 (SAMPLE),Pharmacy,Attock,Collector C (SAMPLE),30,2000000,16,1940900,1471600,469300,434500,5.02,22.7,75.82,23.46,Slow
+CUST-054,Jhelum General Store 054 (SAMPLE),General Store,Jhelum,Collector D (SAMPLE),30,1500000,16,1277500,808400,469100,370000,6.31,32.5,63.28,31.27,Slow
+CUST-081,Islamabad Pharmacy 081 (SAMPLE),Pharmacy,Islamabad,Collector B (SAMPLE),45,1500000,22,2680000,2214000,466000,0,17.09,6.3,82.61,31.07,Reliable
+CUST-092,Rawalpindi General Store 092 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),45,2000000,21,1792400,1346200,446200,331700,0.0,27.5,75.11,22.31,Slow
+CUST-042,Islamabad Supermarket 042 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),45,600000,17,5816500,5394100,422400,41000,77.7,2.3,92.74,70.4,Prompt
+CUST-089,Chakwal General Store 089 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),30,2000000,14,1386100,981800,404300,236200,0.0,30.5,70.83,20.22,Slow
+CUST-104,Chakwal Supermarket 104 (SAMPLE),Supermarket,Chakwal,Collector E (SAMPLE),30,5000000,19,4742800,4341200,401600,0,75.0,1.7,91.53,8.03,Prompt
+CUST-012,Attock Hotel / Cafe 012 (SAMPLE),Hotel / Cafe,Attock,Collector C (SAMPLE),45,3000000,22,3222200,2822700,399500,245400,1.8,33.2,87.6,13.32,Slow
+CUST-087,Islamabad Pharmacy 087 (SAMPLE),Pharmacy,Islamabad,Collector B (SAMPLE),30,1000000,26,3477800,3084700,393100,7200,9.59,7.4,88.7,39.31,Reliable
+CUST-055,Rawalpindi General Store 055 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),45,1000000,15,1194900,803500,391400,279900,0.0,31.6,67.24,39.14,Slow
+CUST-106,Islamabad Supermarket 106 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),30,2000000,21,6333300,5954000,379300,123100,15.86,10.0,94.01,18.96,Reliable
+CUST-095,Islamabad Hotel / Cafe 095 (SAMPLE),Hotel / Cafe,Islamabad,Collector B (SAMPLE),30,3000000,16,2761700,2382500,379200,0,70.24,1.9,86.27,12.64,Prompt
+CUST-053,Islamabad General Store 053 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,1500000,21,2183700,1806000,377700,39200,62.69,2.5,82.7,25.18,Prompt
+CUST-030,Chakwal Pharmacy 030 (SAMPLE),Pharmacy,Chakwal,Collector E (SAMPLE),15,600000,24,4344100,3966400,377700,377700,17.2,8.3,91.31,62.95,Reliable
+CUST-043,Rawalpindi Hotel / Cafe 043 (SAMPLE),Hotel / Cafe,Rawalpindi,Collector A (SAMPLE),15,3000000,16,2145300,1768400,376900,195000,0.0,27.4,82.43,12.56,Slow
+CUST-085,Jhelum General Store 085 (SAMPLE),General Store,Jhelum,Collector D (SAMPLE),30,1500000,20,1862300,1491600,370700,132300,4.81,7.5,80.09,24.71,Reliable
+CUST-120,Jhelum Supermarket 120 (SAMPLE),Supermarket,Jhelum,Collector D (SAMPLE),30,3000000,14,3849000,3486500,362500,107400,9.44,31.3,90.58,12.08,Slow
+CUST-084,Islamabad Supermarket 084 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),45,1500000,21,7334300,6976400,357900,0,78.45,2.0,95.12,23.86,Prompt
+CUST-052,Islamabad Hotel / Cafe 052 (SAMPLE),Hotel / Cafe,Islamabad,Collector B (SAMPLE),15,1500000,19,3056500,2702900,353600,353600,2.94,8.1,88.43,23.57,Reliable
+CUST-075,Islamabad General Store 075 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,1000000,18,1614000,1261200,352800,352800,0.0,30.6,78.14,35.28,Slow
+CUST-112,Islamabad General Store 112 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,3000000,16,1457100,1105400,351700,351700,43.92,5.7,75.86,11.72,Slow
+CUST-016,Islamabad General Store 016 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),45,3000000,22,1597300,1276800,320500,155500,2.42,26.5,79.93,10.68,Slow
+CUST-022,Rawalpindi General Store 022 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),45,5000000,26,2425000,2121900,303100,63200,20.19,9.2,87.5,6.06,Reliable
+CUST-078,Attock Supermarket 078 (SAMPLE),Supermarket,Attock,Collector C (SAMPLE),30,5000000,25,8465800,8165400,300400,239600,17.83,7.0,96.45,6.01,Reliable
+CUST-059,Rawalpindi Institutional 059 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),30,600000,26,8473000,8177200,295800,31100,69.78,1.7,96.51,49.3,Prompt
+CUST-003,Rawalpindi General Store 003 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),15,1000000,16,1852800,1562200,290600,80600,11.74,7.7,84.32,29.06,Reliable
+CUST-007,Rawalpindi General Store 007 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),30,1500000,19,1766700,1478200,288500,21400,72.77,1.9,83.67,19.23,Prompt
+CUST-066,Rawalpindi General Store 066 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),45,2000000,25,2692600,2426200,266400,0,65.07,3.2,90.11,13.32,Reliable
+CUST-061,Islamabad Institutional 061 (SAMPLE),Institutional,Islamabad,Collector B (SAMPLE),15,2000000,22,8007100,7748800,258300,0,30.36,9.8,96.77,12.92,Reliable
+CUST-062,Attock General Store 062 (SAMPLE),General Store,Attock,Collector C (SAMPLE),15,5000000,6,750900,500300,250600,250600,28.22,19.5,66.63,5.01,Slow
+CUST-111,Rawalpindi General Store 111 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),15,1000000,20,1653000,1402700,250300,0,21.44,7.6,84.86,25.03,Reliable
+CUST-033,Islamabad General Store 033 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),45,1500000,24,1910600,1672200,238400,85900,9.42,10.9,87.52,15.89,Reliable
+CUST-027,Jhelum Supermarket 027 (SAMPLE),Supermarket,Jhelum,Collector D (SAMPLE),30,600000,29,9264900,9030200,234700,234700,12.99,8.7,97.47,39.12,Reliable
+CUST-101,Rawalpindi Institutional 101 (SAMPLE),Institutional,Rawalpindi,Collector A (SAMPLE),45,1500000,16,4515700,4283100,232600,24800,81.46,1.5,94.85,15.51,Prompt
+CUST-064,Islamabad General Store 064 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),45,1000000,17,1428700,1217300,211400,46200,10.01,13.7,85.2,21.14,Reliable
+CUST-008,Islamabad General Store 008 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,1000000,24,1923900,1730200,193700,300,75.31,1.8,89.93,19.37,Prompt
+CUST-050,Attock General Store 050 (SAMPLE),General Store,Attock,Collector C (SAMPLE),15,600000,18,1806700,1614800,191900,191900,0.0,30.0,89.38,31.98,Slow
+CUST-058,Rawalpindi General Store 058 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),30,3000000,19,1677400,1487500,189900,0,71.56,2.0,88.68,6.33,Prompt
+CUST-044,Jhelum General Store 044 (SAMPLE),General Store,Jhelum,Collector D (SAMPLE),15,1500000,16,1667500,1485600,181900,0,80.33,0.6,89.09,12.13,Prompt
+CUST-079,Jhelum Supermarket 079 (SAMPLE),Supermarket,Jhelum,Collector D (SAMPLE),30,1000000,27,7328900,7162800,166100,86300,89.05,1.2,97.73,16.61,Prompt
+CUST-020,Rawalpindi General Store 020 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),30,1500000,18,2101500,1945300,156200,28800,80.14,0.8,92.57,10.41,Prompt
+CUST-116,Islamabad General Store 116 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,1000000,19,1478700,1325300,153400,108100,0.0,29.5,89.63,15.34,Slow
+CUST-100,Chakwal General Store 100 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),15,5000000,27,2721200,2568500,152700,152700,46.8,4.4,94.39,3.05,Reliable
+CUST-094,Rawalpindi Hotel / Cafe 094 (SAMPLE),Hotel / Cafe,Rawalpindi,Collector A (SAMPLE),30,1000000,18,2682100,2544500,137600,43500,79.06,2.9,94.87,13.76,Prompt
+CUST-051,Attock General Store 051 (SAMPLE),General Store,Attock,Collector C (SAMPLE),30,2000000,16,1213200,1082700,130500,0,72.66,1.0,89.24,6.52,Prompt
+CUST-067,Islamabad Pharmacy 067 (SAMPLE),Pharmacy,Islamabad,Collector B (SAMPLE),30,1500000,19,2539300,2418500,120800,120800,68.25,2.7,95.24,8.05,Prompt
+CUST-072,Chakwal Hotel / Cafe 072 (SAMPLE),Hotel / Cafe,Chakwal,Collector E (SAMPLE),30,1500000,22,3492800,3384400,108400,108400,0.0,39.4,96.9,7.23,Slow
+CUST-118,Islamabad General Store 118 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,2000000,16,1298700,1210400,88300,2700,67.76,3.0,93.2,4.42,Reliable
+CUST-093,Chakwal General Store 093 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),15,5000000,12,1029300,949500,79800,0,5.03,9.3,92.25,1.6,Reliable
+CUST-035,Attock General Store 035 (SAMPLE),General Store,Attock,Collector C (SAMPLE),30,1500000,17,1706300,1627900,78400,0,83.3,1.3,95.41,5.23,Prompt
+CUST-091,Rawalpindi General Store 091 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),30,1000000,19,2207400,2131100,76300,76300,23.91,9.8,96.54,7.63,Reliable
+CUST-034,Rawalpindi General Store 034 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),30,3000000,17,2056600,1981500,75100,0,82.83,1.6,96.35,2.5,Prompt
+CUST-113,Islamabad Supermarket 113 (SAMPLE),Supermarket,Islamabad,Collector B (SAMPLE),30,3000000,16,3669400,3602100,67300,67300,11.77,7.8,98.17,2.24,Reliable
+CUST-018,Islamabad General Store 018 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,2000000,15,1198600,1137400,61200,0,69.5,2.5,94.89,3.06,Prompt
+CUST-102,Chakwal Hotel / Cafe 102 (SAMPLE),Hotel / Cafe,Chakwal,Collector E (SAMPLE),30,600000,22,3742500,3698500,44000,1700,82.63,1.8,98.82,7.33,Prompt
+CUST-038,Rawalpindi General Store 038 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),15,1000000,17,2035300,2013200,22100,0,74.49,0.8,98.91,2.21,Prompt
+CUST-039,Chakwal General Store 039 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),15,1000000,15,1544500,1524800,19700,0,76.49,1.1,98.72,1.97,Prompt
+CUST-013,Chakwal General Store 013 (SAMPLE),General Store,Chakwal,Collector E (SAMPLE),15,1000000,15,1312000,1295700,16300,0,89.51,0.9,98.76,1.63,Prompt
+CUST-014,Attock Pharmacy 014 (SAMPLE),Pharmacy,Attock,Collector C (SAMPLE),15,3000000,19,3653800,3641900,11900,11900,82.74,1.5,99.67,0.4,Prompt
+CUST-097,Attock General Store 097 (SAMPLE),General Store,Attock,Collector C (SAMPLE),45,600000,17,1697200,1696000,1200,1200,82.35,2.8,99.93,0.2,Prompt
+CUST-073,Chakwal Institutional 073 (SAMPLE),Institutional,Chakwal,Collector E (SAMPLE),15,600000,17,5510100,5510100,0,0,76.13,1.8,100.0,0.0,Prompt
+CUST-006,Rawalpindi Pharmacy 006 (SAMPLE),Pharmacy,Rawalpindi,Collector A (SAMPLE),30,1000000,23,2751500,2751500,0,0,83.07,1.8,100.0,0.0,Prompt
+CUST-002,Attock Supermarket 002 (SAMPLE),Supermarket,Attock,Collector C (SAMPLE),30,1500000,9,2995300,2995300,0,0,69.6,2.2,100.0,0.0,Prompt
+CUST-082,Islamabad General Store 082 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),30,1500000,10,854300,854300,0,0,72.0,4.6,100.0,0.0,Reliable
+CUST-068,Islamabad General Store 068 (SAMPLE),General Store,Islamabad,Collector B (SAMPLE),15,2000000,17,2189600,2189600,0,0,75.97,1.3,100.0,0.0,Prompt
+CUST-010,Rawalpindi General Store 010 (SAMPLE),General Store,Rawalpindi,Collector A (SAMPLE),45,1500000,10,814200,814200,0,0,4.95,9.2,100.0,0.0,Reliable
+CUST-107,Islamabad Hotel / Cafe 107 (SAMPLE),Hotel / Cafe,Islamabad,Collector B (SAMPLE),30,5000000,15,2982400,2982400,0,0,90.02,1.8,100.0,0.0,Prompt
+CUST-108,Attock General Store 108 (SAMPLE),General Store,Attock,Collector C (SAMPLE),30,3000000,16,1529200,1529200,0,0,80.37,2.3,100.0,0.0,Prompt

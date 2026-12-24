@@ -1,0 +1,11 @@
+customer_id,customer_name,region,collector,segment,outstanding_pkr,overdue_pkr,share_of_outstanding_pct,credit_utilisation_pct
+CUST-056,Rawalpindi Institutional 056 (SAMPLE),Rawalpindi,Collector A (SAMPLE),Chronic / at-risk,4554800,3930100,5.46,303.65
+CUST-025,Rawalpindi Supermarket 025 (SAMPLE),Rawalpindi,Collector A (SAMPLE),Chronic / at-risk,3381700,3041400,4.05,112.72
+CUST-086,Jhelum Supermarket 086 (SAMPLE),Jhelum,Collector D (SAMPLE),Chronic / at-risk,3239200,2932900,3.88,323.92
+CUST-103,Islamabad Institutional 103 (SAMPLE),Islamabad,Collector B (SAMPLE),Slow,3071000,1961800,3.68,61.42
+CUST-037,Rawalpindi Institutional 037 (SAMPLE),Rawalpindi,Collector A (SAMPLE),Chronic / at-risk,2844300,2555900,3.41,142.22
+CUST-001,Islamabad Supermarket 001 (SAMPLE),Islamabad,Collector B (SAMPLE),Slow,2638400,1888400,3.16,175.89
+CUST-049,Jhelum Pharmacy 049 (SAMPLE),Jhelum,Collector D (SAMPLE),Chronic / at-risk,2615100,2332900,3.13,130.76
+CUST-090,Islamabad Supermarket 090 (SAMPLE),Islamabad,Collector B (SAMPLE),Chronic / at-risk,2278100,2151800,2.73,45.56
+CUST-032,Rawalpindi Supermarket 032 (SAMPLE),Rawalpindi,Collector A (SAMPLE),Slow,2146600,835400,2.57,214.66
+CUST-023,Rawalpindi Institutional 023 (SAMPLE),Rawalpindi,Collector A (SAMPLE),Reliable,2037700,389800,2.44,67.92

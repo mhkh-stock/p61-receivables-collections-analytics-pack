@@ -1,0 +1,6 @@
+collector,invoices,billed_pkr,collected_pkr,outstanding_pkr,overdue_pkr,fully_paid_invoices,collection_rate_pct,overdue_share_of_outstanding_pct,fully_paid_pct
+Collector D (SAMPLE),217,45148500,33762400,11386100,9117100,131,74.78,80.07,60.37
+Collector A (SAMPLE),739,142703200,107663100,35040100,18298200,535,75.45,52.22,72.4
+Collector B (SAMPLE),706,123984300,101670500,22313800,12398000,536,82.0,55.56,75.92
+Collector E (SAMPLE),353,69300300,59512200,9788100,4505300,278,85.88,46.03,78.75
+Collector C (SAMPLE),251,41686700,36789900,4896800,2908000,206,88.25,59.39,82.07
